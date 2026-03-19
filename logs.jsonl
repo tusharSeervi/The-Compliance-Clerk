@@ -1,0 +1,4 @@
+
+{"timestamp": "2026-03-19T05:54:10.167293+00:00", "document_type": "echallan", "prompt": "", "response": "", "status": "input_error", "pdf_path": "c:\\WEB DEV\\Open-Source\\project\\missing.pdf", "error": "PDF not found: c:\\WEB DEV\\Open-Source\\project\\missing.pdf"}
+{"timestamp": "2026-03-19T06:20:26.021486+00:00", "document_type": "echallan", "file_name": "missing.pdf", "prompt": "N/A", "response": "N/A", "status": "input_error", "error": "c:\\WEB DEV\\Open-Source\\project\\missing.pdf not found"}
+{"timestamp": "2026-03-19T06:20:26.635961+00:00", "document_type": "echallan", "file_name": "missing.pdf", "status": "completed", "processing_time_sec": 0.61}
